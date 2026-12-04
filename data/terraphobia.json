@@ -5,9 +5,16 @@
     "creators": [
         "Jakalope"
     ],
-    "verifier": "DaanPGD",
+    "verifier": "Samfinn",
     "verification": "",
     "percentToQualify": "100",
     "password": "temp",
-    "records": []
+    "records": [
+        {
+            "user": "DaanPGD",
+            "link": "",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
 }
